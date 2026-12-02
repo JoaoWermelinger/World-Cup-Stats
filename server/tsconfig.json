@@ -18,5 +18,8 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "moduleResolution": "node16"
-  }
-}
+  },
+  "include": [
+    "src/**/*", "../shared/**/*.ts"
+  ]
+} 

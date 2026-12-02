@@ -1,0 +1,49 @@
+team_id,team_name,fifa_code,group_letter,confederation,fifa_ranking_pre_tournament,elo_rating,manager_name
+37,Argentina,ARG,J,CONMEBOL,1,1877,Lionel Scaloni
+29,Spain,ESP,H,UEFA,2,1874,Luis de la Fuente
+33,France,FRA,I,UEFA,3,1870,Didier Deschamps
+45,England,ENG,L,UEFA,4,1828,Thomas Tuchel
+41,Portugal,POR,K,UEFA,5,1767,Roberto Martínez
+9,Brazil,BRA,C,CONMEBOL,6,1765,Carlo Ancelotti
+10,Morocco,MAR,C,CAF,7,1755,Walid Regragui
+21,Netherlands,NED,F,UEFA,8,1753,Ronald Koeman
+25,Belgium,BEL,G,UEFA,9,1742,Domenico Tedesco
+17,Germany,GER,E,UEFA,10,1735,Julian Nagelsmann
+46,Croatia,CRO,L,UEFA,11,1714,Zlatko Dalić
+44,Colombia,COL,K,CONMEBOL,13,1698,Néstor Lorenzo
+1,Mexico,MEX,A,CONCACAF,14,1687,Javier Aguirre
+34,Senegal,SEN,I,CAF,15,1684,Pape Thiaw
+32,Uruguay,URU,H,CONMEBOL,16,1673,Marcelo Bielsa
+13,USA,USA,D,CONCACAF,17,1671,Mauricio Pochettino
+22,Japan,JPN,F,AFC,18,1661,Hajime Moriyasu
+8,Switzerland,SUI,B,UEFA,19,1650,Murat Yakin
+27,IR Iran,IRN,G,AFC,20,1619,Amir Ghalenoei
+16,Türkiye,TUR,D,UEFA,22,1605,Vincenzo Montella
+20,Ecuador,ECU,E,CONMEBOL,23,1598,Sebastián Beccacece
+39,Austria,AUT,J,UEFA,24,1597,Ralf Rangnick
+3,South Korea,KOR,A,AFC,25,1591,Hong Myung-bo
+15,Australia,AUS,D,AFC,27,1579,Tony Popovic
+38,Algeria,ALG,J,CAF,28,1571,Vladimir Petković
+26,Egypt,EGY,G,CAF,29,1562,Hossam Hassan
+5,Canada,CAN,B,CONCACAF,30,1559,Jesse Marsch
+36,Norway,NOR,I,UEFA,31,1557,Ståle Solbakken
+19,Côte d'Ivoire,CIV,E,CAF,33,1540,Emerse Faé
+48,Panama,PAN,L,CONCACAF,34,1539,Thomas Christiansen
+23,Sweden,SWE,F,UEFA,38,1509,Jon Dahl Tomasson
+4,Czechia,CZE,A,UEFA,40,1505,Miroslav Koubek
+14,Paraguay,PAR,D,CONMEBOL,41,1505,Gustavo Alfaro
+12,Scotland,SCO,C,UEFA,42,1505,Steve Clarke
+24,Tunisia,TUN,F,CAF,45,1476,Hervé Renard
+42,Congo DR,COD,K,CAF,46,1474,Sébastien Desabre
+43,Uzbekistan,UZB,K,AFC,50,1458,Fabio Cannavaro
+7,Qatar,QAT,B,AFC,56,1450,Julen Lopetegui
+35,Iraq,IRQ,I,AFC,57,1446,Graham Arnold
+2,South Africa,RSA,A,CAF,60,1428,Hugo Broos
+31,Saudi Arabia,KSA,H,AFC,61,1423,Georgios Donis
+40,Jordan,JOR,J,AFC,63,1387,Jamal Sellami
+6,Bosnia and Herzegovina,BIH,B,UEFA,64,1387,Sergej Barbarez
+30,Cabo Verde,CPV,H,CAF,67,1371,Bubista
+47,Ghana,GHA,L,CAF,73,1346,Carlos Queiroz
+18,Curaçao,CUW,E,CONCACAF,82,1294,Dick Advocaat
+11,Haiti,HAI,C,CONCACAF,83,1293,Sébastien Migné
+28,New Zealand,NZL,G,OFC,85,1275,Darren Bazeley
