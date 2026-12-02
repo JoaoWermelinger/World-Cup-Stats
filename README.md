@@ -6,15 +6,15 @@ O World Cup Stats, é uma plataforma web dedicada à visualização, informaçõ
 
 - Funcionalidades
 
-  Diversos filtros para melhorar sua experiência
-  Ranking de seleções oficial da FIFA
-  Interface responsiva para dispositivos móveis e desktop
+  Diversos filtros para melhorar sua experiência<br>
+  Ranking de seleções oficial da FIFA<br>
+  Interface responsiva para dispositivos móveis e desktop<br>
 
 🛠️ Tecnologias Utilizadas
 
-Front-end: React com Typescript
-Back-end: Node com Typescript
-Estilização: TailwindCSS
-Dados/API: Planilha de dados públicos sobre o evento
+Front-end: React com Typescript<br>
+Back-end: Node com Typescript<br>
+Estilização: TailwindCSS<br>
+Dados/API: Planilha de dados públicos sobre o evento<br>
 
 Desenvolvido por João Wermelinger
